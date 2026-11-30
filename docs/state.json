@@ -9,18 +9,18 @@
       "qty": 532.0,
       "avg_price": 18.79,
       "note": "buy signal",
-      "cmp": 15.329999923706055,
+      "cmp": 15.289999961853027,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-11-30",
-      "dma": 15.756999969482422,
-      "pct_dist": -2.7099070038926523,
-      "ema_fast": 15.371740213055343,
-      "ema_slow": 18.503397828405713,
+      "dma": 15.752999973297118,
+      "pct_dist": -2.939122784415169,
+      "ema_fast": 15.358406892437667,
+      "ema_slow": 18.501446610754346,
       "invested": 9996.279999999999,
-      "value": 8155.559959411621,
-      "pnl": -1840.7200405883777,
-      "pnl_pct": -18.41405043264473,
+      "value": 8134.279979705811,
+      "pnl": -1862.0000202941883,
+      "pnl_pct": -18.626929420686388,
       "days_held": 25,
       "days_left": 0,
       "tp_price": 19.1658,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "stop_loss",
       "exit_label": "Stop-loss hit",
-      "exit_detail": "low 15.30 <= stop 18.04 (-4%); live price 15.33"
+      "exit_detail": "low 15.28 <= stop 18.04 (-4%); live price 15.29"
     }
   ],
   "closed_positions": [
@@ -608,9 +608,9 @@
   "summary": {
     "invested": 9996.279999999999,
     "priced_invested": 9996.279999999999,
-    "value": 8155.559959411621,
-    "pnl": -1840.7200405883777,
-    "pnl_pct": -18.414050432644725,
+    "value": 8134.279979705811,
+    "pnl": -1862.0000202941883,
+    "pnl_pct": -18.62692942068638,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -637,11 +637,11 @@
       "slot": 1,
       "ticker": "SILVER001.NS",
       "display_ticker": "SILVER001",
-      "price": 15.460000038146973,
-      "pct_dist": -3.320617516733944,
+      "price": 15.390000343322754,
+      "pct_dist": -3.7162141602163823,
       "rank": 1,
-      "qty": 692,
-      "amount": 10698.320026397705,
+      "qty": 695,
+      "amount": 10696.050238609314,
       "date": "2026-11-30"
     }
   ],
@@ -672,7 +672,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-11-30T09:30:51",
+  "last_scan": "2026-11-30T09:45:42",
   "telegram_configured": true,
-  "server_time": "2026-11-30T09:30:51"
+  "server_time": "2026-11-30T09:45:42"
 }
