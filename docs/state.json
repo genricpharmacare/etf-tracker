@@ -9,18 +9,18 @@
       "qty": 532.0,
       "avg_price": 18.79,
       "note": "buy signal",
-      "cmp": 15.260000228881836,
+      "cmp": 15.270000457763672,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-02",
-      "dma": 15.578999996185303,
-      "pct_dist": -2.04762672431849,
-      "ema_fast": 15.323382398167539,
-      "ema_slow": 18.34328740433618,
+      "dma": 15.417000102996827,
+      "pct_dist": -0.9534905899402604,
+      "ema_fast": 15.323366178856485,
+      "ema_slow": 18.19708304052305,
       "invested": 9996.279999999999,
-      "value": 8118.320121765137,
-      "pnl": -1877.9598782348621,
-      "pnl_pct": -18.786587392858774,
+      "value": 8123.640243530273,
+      "pnl": -1872.6397564697254,
+      "pnl_pct": -18.7333663769895,
       "days_held": 27,
       "days_left": 0,
       "tp_price": 19.1658,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "stop_loss",
       "exit_label": "Stop-loss hit",
-      "exit_detail": "low 14.91 <= stop 18.04 (-4%); live price 15.26"
+      "exit_detail": "low 14.91 <= stop 18.04 (-4%); live price 15.27"
     }
   ],
   "closed_positions": [
@@ -71,6 +71,19 @@
     }
   ],
   "alerts": [
+    {
+      "id": 44,
+      "position_id": -2,
+      "display_ticker": "MOMETAL",
+      "reason": "buy_signal",
+      "label": "Buy signal (rank entry)",
+      "price": 11.8100004196167,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-1.82% vs 10DMA). Suggested qty 906 (~₹10,700)",
+      "created_at": "2026-12-02T09:45:42",
+      "seen": false,
+      "telegram_ok": true
+    },
     {
       "id": 43,
       "position_id": -2,
@@ -634,9 +647,9 @@
   "summary": {
     "invested": 9996.279999999999,
     "priced_invested": 9996.279999999999,
-    "value": 8118.320121765137,
-    "pnl": -1877.9598782348621,
-    "pnl_pct": -18.786587392858767,
+    "value": 8123.640243530273,
+    "pnl": -1872.6397564697254,
+    "pnl_pct": -18.733366376989498,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -661,13 +674,13 @@
   "entry_signals": [
     {
       "slot": 1,
-      "ticker": "MOSILVER.NS",
-      "display_ticker": "MOSILVER",
-      "price": 150.39999389648438,
-      "pct_dist": -2.550914963806481,
+      "ticker": "MOMETAL.NS",
+      "display_ticker": "MOMETAL",
+      "price": 11.8100004196167,
+      "pct_dist": -1.820596696633578,
       "rank": 1,
-      "qty": 71,
-      "amount": 10678.39956665039,
+      "qty": 906,
+      "amount": 10699.86038017273,
       "date": "2026-12-02"
     }
   ],
@@ -698,7 +711,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-02T09:30:53",
+  "last_scan": "2026-12-02T09:45:42",
   "telegram_configured": true,
-  "server_time": "2026-12-02T09:30:53"
+  "server_time": "2026-12-02T09:45:42"
 }
