@@ -9,18 +9,18 @@
       "qty": 532.0,
       "avg_price": 18.79,
       "note": "buy signal",
-      "cmp": 15.270000457763672,
+      "cmp": 15.260000228881836,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-02",
-      "dma": 15.580000019073486,
-      "pct_dist": -1.9897276054576616,
-      "ema_fast": 15.326715807794818,
-      "ema_slow": 18.343775220379197,
+      "dma": 15.578999996185303,
+      "pct_dist": -2.04762672431849,
+      "ema_fast": 15.323382398167539,
+      "ema_slow": 18.34328740433618,
       "invested": 9996.279999999999,
-      "value": 8123.640243530273,
-      "pnl": -1872.6397564697254,
-      "pnl_pct": -18.7333663769895,
+      "value": 8118.320121765137,
+      "pnl": -1877.9598782348621,
+      "pnl_pct": -18.786587392858774,
       "days_held": 27,
       "days_left": 0,
       "tp_price": 19.1658,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "stop_loss",
       "exit_label": "Stop-loss hit",
-      "exit_detail": "low 14.91 <= stop 18.04 (-4%); live price 15.27"
+      "exit_detail": "low 14.91 <= stop 18.04 (-4%); live price 15.26"
     }
   ],
   "closed_positions": [
@@ -71,6 +71,19 @@
     }
   ],
   "alerts": [
+    {
+      "id": 43,
+      "position_id": -2,
+      "display_ticker": "MOSILVER",
+      "reason": "buy_signal",
+      "label": "Buy signal (rank entry)",
+      "price": 150.39999389648438,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-2.55% vs 10DMA). Suggested qty 71 (~₹10,678)",
+      "created_at": "2026-12-02T09:30:53",
+      "seen": false,
+      "telegram_ok": true
+    },
     {
       "id": 42,
       "position_id": -2,
@@ -621,9 +634,9 @@
   "summary": {
     "invested": 9996.279999999999,
     "priced_invested": 9996.279999999999,
-    "value": 8123.640243530273,
-    "pnl": -1872.6397564697254,
-    "pnl_pct": -18.733366376989498,
+    "value": 8118.320121765137,
+    "pnl": -1877.9598782348621,
+    "pnl_pct": -18.786587392858767,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -645,7 +658,19 @@
       "cash_est": null
     }
   ],
-  "entry_signals": [],
+  "entry_signals": [
+    {
+      "slot": 1,
+      "ticker": "MOSILVER.NS",
+      "display_ticker": "MOSILVER",
+      "price": 150.39999389648438,
+      "pct_dist": -2.550914963806481,
+      "rank": 1,
+      "qty": 71,
+      "amount": 10678.39956665039,
+      "date": "2026-12-02"
+    }
+  ],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -673,7 +698,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-02T09:15:30",
+  "last_scan": "2026-12-02T09:30:53",
   "telegram_configured": true,
-  "server_time": "2026-12-02T09:15:30"
+  "server_time": "2026-12-02T09:30:53"
 }

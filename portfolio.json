@@ -602,15 +602,40 @@
       "created_at": "2026-12-01T09:30:49",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 43,
+      "position_id": -2,
+      "ticker": "MOSILVER.NS",
+      "key": "2026-12-02|1|MOSILVER.NS",
+      "reason": "buy_signal",
+      "price": 150.39999389648438,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-2.55% vs 10DMA). Suggested qty 71 (~₹10,678)",
+      "created_at": "2026-12-02T09:30:53",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-02T09:15:30",
+    "last_scan": "2026-12-02T09:30:53",
     "entry_signals": {
       "date": "2026-12-02",
-      "signals": []
+      "signals": [
+        {
+          "slot": 1,
+          "ticker": "MOSILVER.NS",
+          "display_ticker": "MOSILVER",
+          "price": 150.39999389648438,
+          "pct_dist": -2.550914963806481,
+          "rank": 1,
+          "qty": 71,
+          "amount": 10678.39956665039,
+          "date": "2026-12-02"
+        }
+      ]
     }
   },
   "next_position_id": 5,
-  "next_alert_id": 43
+  "next_alert_id": 44
 }
