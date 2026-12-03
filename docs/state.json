@@ -9,19 +9,19 @@
       "qty": 532.0,
       "avg_price": 18.79,
       "note": "buy signal",
-      "cmp": 15.239999771118164,
+      "cmp": 15.260000228881836,
       "price_source": "live",
       "price_error": null,
-      "price_date": "2026-12-02",
-      "dma": 15.414000034332275,
-      "pct_dist": -1.128845613251284,
-      "ema_fast": 15.31336594997465,
-      "ema_slow": 18.195619592394,
+      "price_date": "2026-12-03",
+      "dma": 15.416000080108642,
+      "pct_dist": -1.0119346809558822,
+      "ema_fast": 15.320032769229206,
+      "ema_slow": 18.196595224480035,
       "invested": 9996.279999999999,
-      "value": 8107.679878234863,
-      "pnl": -1888.6001217651356,
-      "pnl_pct": -18.893029424597312,
-      "days_held": 27,
+      "value": 8118.320121765137,
+      "pnl": -1877.9598782348621,
+      "pnl_pct": -18.786587392858774,
+      "days_held": 28,
       "days_left": 0,
       "tp_price": 19.1658,
       "sl_price": 18.0384,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "stop_loss",
       "exit_label": "Stop-loss hit",
-      "exit_detail": "low 14.91 <= stop 18.04 (-4%); live price 15.24"
+      "exit_detail": "low 15.26 <= stop 18.04 (-4%); live price 15.26"
     }
   ],
   "closed_positions": [
@@ -647,9 +647,9 @@
   "summary": {
     "invested": 9996.279999999999,
     "priced_invested": 9996.279999999999,
-    "value": 8107.679878234863,
-    "pnl": -1888.6001217651356,
-    "pnl_pct": -18.89302942459731,
+    "value": 8118.320121765137,
+    "pnl": -1877.9598782348621,
+    "pnl_pct": -18.786587392858767,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -671,19 +671,7 @@
       "cash_est": null
     }
   ],
-  "entry_signals": [
-    {
-      "slot": 1,
-      "ticker": "MOMETAL.NS",
-      "display_ticker": "MOMETAL",
-      "price": 11.8100004196167,
-      "pct_dist": -1.820596696633578,
-      "rank": 1,
-      "qty": 906,
-      "amount": 10699.86038017273,
-      "date": "2026-12-02"
-    }
-  ],
+  "entry_signals": [],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -711,7 +699,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-02T10:00:42",
+  "last_scan": "2026-12-03T03:41:50",
   "telegram_configured": true,
-  "server_time": "2026-12-02T10:00:42"
+  "server_time": "2026-12-03T03:41:50"
 }
