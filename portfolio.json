@@ -628,15 +628,40 @@
       "created_at": "2026-12-02T09:45:42",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 45,
+      "position_id": -2,
+      "ticker": "CEMNTGROWW.NS",
+      "key": "2026-12-03|1|CEMNTGROWW.NS",
+      "reason": "buy_signal",
+      "price": 14.270000457763672,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-2.45% vs 10DMA). Suggested qty 750 (~₹10,703)",
+      "created_at": "2026-12-03T09:30:56",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-03T09:15:33",
+    "last_scan": "2026-12-03T09:30:56",
     "entry_signals": {
       "date": "2026-12-03",
-      "signals": []
+      "signals": [
+        {
+          "slot": 1,
+          "ticker": "CEMNTGROWW.NS",
+          "display_ticker": "CEMNTGROWW",
+          "price": 14.270000457763672,
+          "pct_dist": -2.4473572816072737,
+          "rank": 1,
+          "qty": 750,
+          "amount": 10702.500343322754,
+          "date": "2026-12-03"
+        }
+      ]
     }
   },
   "next_position_id": 5,
-  "next_alert_id": 45
+  "next_alert_id": 46
 }
