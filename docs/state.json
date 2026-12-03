@@ -13,10 +13,10 @@
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-03",
-      "dma": 15.468000030517578,
-      "pct_dist": 2.0170655665765067,
-      "ema_fast": 15.493365937258991,
-      "ema_slow": 18.221016359514987,
+      "dma": 15.348999977111816,
+      "pct_dist": 2.807998934797544,
+      "ema_fast": 15.473355090476534,
+      "ema_slow": 18.077813905799605,
       "invested": 9996.279999999999,
       "value": 8394.959857940674,
       "pnl": -1601.320142059325,
@@ -690,7 +690,7 @@
       "ticker": "CEMNTGROWW.NS",
       "display_ticker": "CEMNTGROWW",
       "price": 14.270000457763672,
-      "pct_dist": -2.4473572816072737,
+      "pct_dist": -2.5339760563714844,
       "rank": 1,
       "qty": 750,
       "amount": 10702.500343322754,
@@ -724,7 +724,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-03T09:30:56",
+  "last_scan": "2026-12-03T09:45:43",
   "telegram_configured": true,
-  "server_time": "2026-12-03T09:30:56"
+  "server_time": "2026-12-03T09:45:43"
 }
