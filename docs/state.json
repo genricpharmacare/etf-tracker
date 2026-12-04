@@ -9,18 +9,18 @@
       "qty": 532.0,
       "avg_price": 18.79,
       "note": "buy signal",
-      "cmp": 15.119999885559082,
+      "cmp": 15.109999656677246,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-04",
-      "dma": 15.282999992370605,
-      "pct_dist": -1.0665452260216868,
-      "ema_fast": 15.253355141339165,
-      "ema_slow": 18.045541675555153,
+      "dma": 15.281999969482422,
+      "pct_dist": -1.1255091817082468,
+      "ema_fast": 15.250021731711886,
+      "ema_slow": 18.045053859512137,
       "invested": 9996.279999999999,
-      "value": 8043.839939117432,
-      "pnl": -1952.4400608825672,
-      "pnl_pct": -19.531666388722286,
+      "value": 8038.519817352295,
+      "pnl": -1957.760182647704,
+      "pnl_pct": -19.584887404591555,
       "days_held": 29,
       "days_left": 0,
       "tp_price": 19.1658,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "stop_loss",
       "exit_label": "Stop-loss hit",
-      "exit_detail": "low 15.06 <= stop 18.04 (-4%); live price 15.12"
+      "exit_detail": "low 15.06 <= stop 18.04 (-4%); live price 15.11"
     }
   ],
   "closed_positions": [
@@ -71,6 +71,19 @@
     }
   ],
   "alerts": [
+    {
+      "id": 46,
+      "position_id": -2,
+      "display_ticker": "CEMNTGROWW",
+      "reason": "buy_signal",
+      "label": "Buy signal (rank entry)",
+      "price": 14.0600004196167,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-3.83% vs 10DMA). Suggested qty 761 (~₹10,700)",
+      "created_at": "2026-12-04T09:30:50",
+      "seen": false,
+      "telegram_ok": true
+    },
     {
       "id": 45,
       "position_id": -2,
@@ -660,9 +673,9 @@
   "summary": {
     "invested": 9996.279999999999,
     "priced_invested": 9996.279999999999,
-    "value": 8043.839939117432,
-    "pnl": -1952.4400608825672,
-    "pnl_pct": -19.53166638872228,
+    "value": 8038.519817352295,
+    "pnl": -1957.760182647704,
+    "pnl_pct": -19.58488740459155,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -684,7 +697,19 @@
       "cash_est": null
     }
   ],
-  "entry_signals": [],
+  "entry_signals": [
+    {
+      "slot": 1,
+      "ticker": "CEMNTGROWW.NS",
+      "display_ticker": "CEMNTGROWW",
+      "price": 14.0600004196167,
+      "pct_dist": -3.830365734103205,
+      "rank": 1,
+      "qty": 761,
+      "amount": 10699.660319328308,
+      "date": "2026-12-04"
+    }
+  ],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -712,7 +737,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-04T09:15:33",
+  "last_scan": "2026-12-04T09:30:50",
   "telegram_configured": true,
-  "server_time": "2026-12-04T09:15:33"
+  "server_time": "2026-12-04T09:30:50"
 }
