@@ -9,19 +9,19 @@
       "qty": 532.0,
       "avg_price": 18.79,
       "note": "buy signal",
-      "cmp": 15.149999618530273,
+      "cmp": 15.75,
       "price_source": "live",
       "price_error": null,
-      "price_date": "2026-12-04",
-      "dma": 15.251000022888183,
-      "pct_dist": -0.6622543059886684,
-      "ema_fast": 15.365569933161115,
-      "ema_slow": 17.93492034267122,
+      "price_date": "2026-12-07",
+      "dma": 15.288000011444092,
+      "pct_dist": 3.02197794485917,
+      "ema_fast": 15.487046681447147,
+      "ema_slow": 17.82333031205241,
       "invested": 9996.279999999999,
-      "value": 8059.7997970581055,
-      "pnl": -1936.4802029418934,
-      "pnl_pct": -19.3720084165499,
-      "days_held": 29,
+      "value": 8379.0,
+      "pnl": -1617.2799999999988,
+      "pnl_pct": -16.178818520489617,
+      "days_held": 32,
       "days_left": 0,
       "tp_price": 19.1658,
       "sl_price": 18.0384,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "stop_loss",
       "exit_label": "Stop-loss hit",
-      "exit_detail": "low 15.06 <= stop 18.04 (-4%); live price 15.15"
+      "exit_detail": "low 15.74 <= stop 18.04 (-4%); live price 15.75"
     }
   ],
   "closed_positions": [
@@ -673,9 +673,9 @@
   "summary": {
     "invested": 9996.279999999999,
     "priced_invested": 9996.279999999999,
-    "value": 8059.7997970581055,
-    "pnl": -1936.4802029418934,
-    "pnl_pct": -19.372008416549892,
+    "value": 8379.0,
+    "pnl": -1617.2799999999988,
+    "pnl_pct": -16.178818520489614,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -697,19 +697,7 @@
       "cash_est": null
     }
   ],
-  "entry_signals": [
-    {
-      "slot": 1,
-      "ticker": "CEMNTGROWW.NS",
-      "display_ticker": "CEMNTGROWW",
-      "price": 14.140000343322754,
-      "pct_dist": -3.1042252712977327,
-      "rank": 1,
-      "qty": 757,
-      "amount": 10703.980259895325,
-      "date": "2026-12-04"
-    }
-  ],
+  "entry_signals": [],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -737,7 +725,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-04T10:00:47",
+  "last_scan": "2026-12-07T03:45:38",
   "telegram_configured": true,
-  "server_time": "2026-12-04T10:00:47"
+  "server_time": "2026-12-07T03:45:38"
 }
