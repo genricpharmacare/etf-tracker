@@ -696,7 +696,7 @@
     }
   ],
   "meta": {
-    "last_scan": "2026-12-09T09:30:54",
+    "last_scan": "2026-12-09T09:45:43",
     "entry_signals": {
       "date": "2026-12-09",
       "signals": [
@@ -704,11 +704,11 @@
           "slot": 1,
           "ticker": "CEMNTGROWW.NS",
           "display_ticker": "CEMNTGROWW",
-          "price": 14.039999961853027,
-          "pct_dist": -2.911279285009506,
+          "price": 14.020000457763672,
+          "pct_dist": -2.5644566586277135,
           "rank": 1,
-          "qty": 762,
-          "amount": 10698.479970932007,
+          "qty": 763,
+          "amount": 10697.260349273682,
           "date": "2026-12-09"
         }
       ]
