@@ -722,7 +722,7 @@
     }
   ],
   "meta": {
-    "last_scan": "2026-12-11T09:30:53",
+    "last_scan": "2026-12-11T09:45:44",
     "entry_signals": {
       "date": "2026-12-11",
       "signals": [
@@ -731,7 +731,7 @@
           "ticker": "MOMETAL.NS",
           "display_ticker": "MOMETAL",
           "price": 11.680000305175781,
-          "pct_dist": -2.6990977266951397,
+          "pct_dist": -2.5936092065814673,
           "rank": 1,
           "qty": 916,
           "amount": 10698.880279541016,
