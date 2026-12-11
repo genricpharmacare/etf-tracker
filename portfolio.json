@@ -706,15 +706,40 @@
       "created_at": "2026-12-10T09:30:48",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 51,
+      "position_id": -2,
+      "ticker": "MOMETAL.NS",
+      "key": "2026-12-11|1|MOMETAL.NS",
+      "reason": "buy_signal",
+      "price": 11.680000305175781,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-2.70% vs 10DMA). Suggested qty 916 (~₹10,699)",
+      "created_at": "2026-12-11T09:30:53",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-11T09:15:35",
+    "last_scan": "2026-12-11T09:30:53",
     "entry_signals": {
       "date": "2026-12-11",
-      "signals": []
+      "signals": [
+        {
+          "slot": 1,
+          "ticker": "MOMETAL.NS",
+          "display_ticker": "MOMETAL",
+          "price": 11.680000305175781,
+          "pct_dist": -2.6990977266951397,
+          "rank": 1,
+          "qty": 916,
+          "amount": 10698.880279541016,
+          "date": "2026-12-11"
+        }
+      ]
     }
   },
   "next_position_id": 5,
-  "next_alert_id": 51
+  "next_alert_id": 52
 }
