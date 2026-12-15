@@ -51,22 +51,6 @@
       "note": "buy signal rank #1",
       "created_at": "2026-11-04T09:43:31.562Z",
       "trade_start": "2026-11-04"
-    },
-    {
-      "id": 4,
-      "ticker": "SILVERCASE.NS",
-      "entry_date": "2026-11-05",
-      "qty": 532,
-      "avg_price": 18.79,
-      "status": "OPEN",
-      "slot": 2,
-      "exit_date": null,
-      "exit_price": null,
-      "exit_reason": null,
-      "exit_pnl_pct": null,
-      "note": "buy signal",
-      "created_at": "2026-11-05T09:46:24.190Z",
-      "trade_start": "2026-11-05"
     }
   ],
   "alerts": [
@@ -295,30 +279,6 @@
       "telegram_ok": true
     },
     {
-      "id": 19,
-      "position_id": 4,
-      "ticker": "SILVERCASE.NS",
-      "reason": "mean_reversion",
-      "price": 18.649999618530273,
-      "pnl_pct": -0.7450791988809246,
-      "detail": "price back at/above 10DMA (+0.11%)",
-      "created_at": "2026-11-09T10:00:50",
-      "seen": false,
-      "telegram_ok": true
-    },
-    {
-      "id": 20,
-      "position_id": 4,
-      "ticker": "SILVERCASE.NS",
-      "reason": "max_holding_period",
-      "price": 18.610000610351562,
-      "pnl_pct": -0.9579531114871562,
-      "detail": "held 5 days, limit is 5",
-      "created_at": "2026-11-10T04:30:31",
-      "seen": false,
-      "telegram_ok": true
-    },
-    {
       "id": 21,
       "position_id": -2,
       "ticker": "IVZINGOLD.NS",
@@ -354,18 +314,6 @@
       "pnl_pct": null,
       "detail": "Slot 1: Rank #1 (-2.93% vs 10DMA). Suggested qty 90 (~₹10,634)",
       "created_at": "2026-11-12T09:30:46",
-      "seen": false,
-      "telegram_ok": true
-    },
-    {
-      "id": 24,
-      "position_id": 4,
-      "ticker": "SILVERCASE.NS",
-      "reason": "stop_loss",
-      "price": 18.0384,
-      "pnl_pct": -3.9999999999999996,
-      "detail": "low 17.98 <= stop 18.04 (-4%); live price 17.98",
-      "created_at": "2026-11-13T03:45:27",
       "seen": false,
       "telegram_ok": true
     },
@@ -700,7 +648,7 @@
       "ticker": "CEMNTGROWW.NS",
       "key": "2026-12-10|1|CEMNTGROWW.NS",
       "reason": "buy_signal",
-      "price": 14.0,
+      "price": 14,
       "pnl_pct": null,
       "detail": "Slot 1: Rank #1 (-2.69% vs 10DMA). Suggested qty 764 (~₹10,696)",
       "created_at": "2026-12-10T09:30:48",
