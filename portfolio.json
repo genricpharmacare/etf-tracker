@@ -696,22 +696,10 @@
     }
   ],
   "meta": {
-    "last_scan": "2026-12-15T12:31:44",
+    "last_scan": "2026-12-16T03:45:27",
     "entry_signals": {
-      "date": "2026-12-15",
-      "signals": [
-        {
-          "slot": 1,
-          "ticker": "ESILVER.NS",
-          "display_ticker": "ESILVER",
-          "price": 147.60000610351562,
-          "pct_dist": -3.72761620055727,
-          "rank": 1,
-          "qty": 72,
-          "amount": 10627.200439453125,
-          "date": "2026-12-15"
-        }
-      ]
+      "date": "2026-12-16",
+      "signals": []
     }
   },
   "next_position_id": 5,

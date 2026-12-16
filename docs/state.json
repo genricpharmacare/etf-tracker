@@ -714,19 +714,7 @@
       "cash_est": 10000.0
     }
   ],
-  "entry_signals": [
-    {
-      "slot": 1,
-      "ticker": "ESILVER.NS",
-      "display_ticker": "ESILVER",
-      "price": 147.60000610351562,
-      "pct_dist": -3.72761620055727,
-      "rank": 1,
-      "qty": 72,
-      "amount": 10627.200439453125,
-      "date": "2026-12-15"
-    }
-  ],
+  "entry_signals": [],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -754,7 +742,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-15T12:31:44",
+  "last_scan": "2026-12-16T03:45:27",
   "telegram_configured": true,
-  "server_time": "2026-12-15T12:31:44"
+  "server_time": "2026-12-16T03:45:27"
 }
