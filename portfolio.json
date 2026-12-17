@@ -65,7 +65,8 @@
       "exit_reason": null,
       "exit_pnl_pct": null,
       "note": "buy signal",
-      "created_at": "2026-12-17T10:00:30.242Z"
+      "created_at": "2026-12-17T10:00:30.242Z",
+      "trade_start": "2026-12-17"
     }
   ],
   "alerts": [
@@ -737,7 +738,7 @@
     }
   ],
   "meta": {
-    "last_scan": "2026-12-17T09:45:42",
+    "last_scan": "2026-12-17T10:00:40",
     "entry_signals": {
       "date": "2026-12-17",
       "signals": [

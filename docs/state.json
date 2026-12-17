@@ -1,5 +1,40 @@
 {
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": 5,
+      "ticker": "ITIETF.NS",
+      "slot": 1,
+      "display_ticker": "ITIETF",
+      "entry_date": "2026-12-17",
+      "qty": 296.0,
+      "avg_price": 36.08,
+      "note": "buy signal",
+      "cmp": 36.20000076293945,
+      "price_source": "live",
+      "price_error": null,
+      "price_date": "2026-12-17",
+      "dma": 37.83399925231934,
+      "pct_dist": -4.31886272049264,
+      "ema_fast": 37.139607077185374,
+      "ema_slow": 36.22727630809813,
+      "invested": 10679.68,
+      "value": 10715.200225830078,
+      "pnl": 35.520225830077834,
+      "pnl_pct": 0.33259634961046236,
+      "days_held": 0,
+      "days_left": 5,
+      "tp_price": 36.8016,
+      "sl_price": 34.636799999999994,
+      "be_price": 36.3506,
+      "be_armed": false,
+      "trailing": false,
+      "trail_stop": null,
+      "trail_since": null,
+      "exit_reason": null,
+      "exit_label": null,
+      "exit_detail": null
+    }
+  ],
   "closed_positions": [
     {
       "id": 3,
@@ -688,23 +723,23 @@
     }
   ],
   "summary": {
-    "invested": 0.0,
-    "priced_invested": 0,
-    "value": 0.0,
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "open_count": 0,
-    "priced_count": 0,
+    "invested": 10679.68,
+    "priced_invested": 10679.68,
+    "value": 10715.200225830078,
+    "pnl": 35.520225830077834,
+    "pnl_pct": 0.3325963496104549,
+    "open_count": 1,
+    "priced_count": 1,
     "unpriced_count": 0,
     "action_count": 0
   },
   "slots": [
     {
       "id": 1,
-      "status": "free",
-      "ticker": null,
-      "position_id": null,
-      "cash_est": 10712.014330499998
+      "status": "invested",
+      "ticker": "ITIETF",
+      "position_id": 5,
+      "cash_est": null
     },
     {
       "id": 2,
@@ -714,19 +749,7 @@
       "cash_est": 10000.0
     }
   ],
-  "entry_signals": [
-    {
-      "slot": 1,
-      "ticker": "ITIETF.NS",
-      "display_ticker": "ITIETF",
-      "price": 36.06999969482422,
-      "pct_dist": -4.629701727199263,
-      "rank": 1,
-      "qty": 296,
-      "amount": 10676.719909667969,
-      "date": "2026-12-17"
-    }
-  ],
+  "entry_signals": [],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -754,7 +777,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-17T09:45:42",
+  "last_scan": "2026-12-17T10:00:40",
   "telegram_configured": true,
-  "server_time": "2026-12-17T09:45:42"
+  "server_time": "2026-12-17T10:00:40"
 }
