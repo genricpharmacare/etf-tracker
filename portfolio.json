@@ -706,15 +706,40 @@
       "created_at": "2026-12-16T09:30:42",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 55,
+      "position_id": -2,
+      "ticker": "ITIETF.NS",
+      "key": "2026-12-17|1|ITIETF.NS",
+      "reason": "buy_signal",
+      "price": 36.04999923706055,
+      "pnl_pct": null,
+      "detail": "Slot 1: Rank #1 (-4.68% vs 10DMA). Suggested qty 297 (~₹10,707)",
+      "created_at": "2026-12-17T09:30:49",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-17T09:15:27",
+    "last_scan": "2026-12-17T09:30:49",
     "entry_signals": {
       "date": "2026-12-17",
-      "signals": []
+      "signals": [
+        {
+          "slot": 1,
+          "ticker": "ITIETF.NS",
+          "display_ticker": "ITIETF",
+          "price": 36.04999923706055,
+          "pct_dist": -4.6775427821500895,
+          "rank": 1,
+          "qty": 297,
+          "amount": 10706.849773406982,
+          "date": "2026-12-17"
+        }
+      ]
     }
   },
   "next_position_id": 5,
-  "next_alert_id": 55
+  "next_alert_id": 56
 }
