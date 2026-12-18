@@ -9,18 +9,18 @@
       "qty": 296.0,
       "avg_price": 36.08,
       "note": "buy signal",
-      "cmp": 36.22999954223633,
+      "cmp": 36.34000015258789,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-18",
-      "dma": 37.7799991607666,
-      "pct_dist": -4.102698922608501,
-      "ema_fast": 36.81418183468717,
-      "ema_slow": 36.222237119583454,
+      "dma": 37.790999221801755,
+      "pct_dist": -3.8395361305418407,
+      "ema_fast": 36.850848704804356,
+      "ema_slow": 36.22760300301524,
       "invested": 10679.68,
-      "value": 10724.079864501953,
-      "pnl": 44.399864501952834,
-      "pnl_pct": 0.4157415250452601,
+      "value": 10756.640045166016,
+      "pnl": 76.96004516601533,
+      "pnl_pct": 0.7206212654875065,
       "days_held": 1,
       "days_left": 4,
       "tp_price": 36.8016,
@@ -32,7 +32,7 @@
       "trail_since": null,
       "exit_reason": "take_profit",
       "exit_label": "Target hit",
-      "exit_detail": "target 36.80 (+2%) touched, day high 37.00; live price 36.23"
+      "exit_detail": "target 36.80 (+2%) touched, day high 37.00; live price 36.34"
     }
   ],
   "closed_positions": [
@@ -725,9 +725,9 @@
   "summary": {
     "invested": 10679.68,
     "priced_invested": 10679.68,
-    "value": 10724.079864501953,
-    "pnl": 44.399864501952834,
-    "pnl_pct": 0.41574152504525264,
+    "value": 10756.640045166016,
+    "pnl": 76.96004516601533,
+    "pnl_pct": 0.720621265487499,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -754,11 +754,11 @@
       "slot": 2,
       "ticker": "TECH.NS",
       "display_ticker": "TECH",
-      "price": 35.599998474121094,
-      "pct_dist": -4.388466295504285,
+      "price": 35.72999954223633,
+      "pct_dist": -3.938702866118091,
       "rank": 1,
-      "qty": 280,
-      "amount": 9967.999572753906,
+      "qty": 279,
+      "amount": 9968.669872283936,
       "date": "2026-12-18"
     }
   ],
@@ -789,7 +789,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-18T09:30:48",
+  "last_scan": "2026-12-18T09:45:46",
   "telegram_configured": true,
-  "server_time": "2026-12-18T09:30:48"
+  "server_time": "2026-12-18T09:45:47"
 }
