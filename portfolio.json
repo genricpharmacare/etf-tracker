@@ -735,27 +735,27 @@
       "created_at": "2026-12-17T09:30:49",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 56,
+      "position_id": 5,
+      "ticker": "ITIETF.NS",
+      "reason": "take_profit",
+      "price": 36.8016,
+      "pnl_pct": 2.000000000000006,
+      "detail": "target 36.80 (+2%) touched, day high 37.00; live price 35.94",
+      "created_at": "2026-12-18T03:45:54",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-17T10:01:04",
+    "last_scan": "2026-12-18T03:45:54",
     "entry_signals": {
-      "date": "2026-12-17",
-      "signals": [
-        {
-          "slot": 1,
-          "ticker": "ITIETF.NS",
-          "display_ticker": "ITIETF",
-          "price": 36.06999969482422,
-          "pct_dist": -4.629701727199263,
-          "rank": 1,
-          "qty": 296,
-          "amount": 10676.719909667969,
-          "date": "2026-12-17"
-        }
-      ]
+      "date": "2026-12-18",
+      "signals": []
     }
   },
   "next_position_id": 6,
-  "next_alert_id": 56
+  "next_alert_id": 57
 }
