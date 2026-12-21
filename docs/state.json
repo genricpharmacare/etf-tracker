@@ -9,30 +9,30 @@
       "qty": 296.0,
       "avg_price": 36.08,
       "note": "buy signal",
-      "cmp": 36.29999923706055,
+      "cmp": 36.68000030517578,
       "price_source": "live",
       "price_error": null,
-      "price_date": "2026-12-18",
-      "dma": 37.78699913024902,
-      "pct_dist": -3.935215622873082,
-      "ema_fast": 36.83751506629524,
-      "ema_slow": 36.225651738843176,
+      "price_date": "2026-12-21",
+      "dma": 37.62299919128418,
+      "pct_dist": -2.506442618553535,
+      "ema_fast": 36.7961210874911,
+      "ema_slow": 36.24849069956593,
       "invested": 10679.68,
-      "value": 10744.799774169922,
-      "pnl": 65.11977416992158,
-      "pnl_pct": 0.6097539829837821,
-      "days_held": 1,
-      "days_left": 4,
+      "value": 10857.280090332031,
+      "pnl": 177.60009033203096,
+      "pnl_pct": 1.6629720209971812,
+      "days_held": 4,
+      "days_left": 1,
       "tp_price": 36.8016,
       "sl_price": 34.636799999999994,
       "be_price": 36.3506,
-      "be_armed": false,
+      "be_armed": true,
       "trailing": false,
       "trail_stop": null,
       "trail_since": null,
-      "exit_reason": "take_profit",
-      "exit_label": "Target hit",
-      "exit_detail": "target 36.80 (+2%) touched, day high 37.00; live price 36.30"
+      "exit_reason": null,
+      "exit_label": null,
+      "exit_detail": null
     }
   ],
   "closed_positions": [
@@ -725,18 +725,18 @@
   "summary": {
     "invested": 10679.68,
     "priced_invested": 10679.68,
-    "value": 10744.799774169922,
-    "pnl": 65.11977416992158,
-    "pnl_pct": 0.6097539829837746,
+    "value": 10857.280090332031,
+    "pnl": 177.60009033203096,
+    "pnl_pct": 1.6629720209971735,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
-    "action_count": 1
+    "action_count": 0
   },
   "slots": [
     {
       "id": 1,
-      "status": "pending_sell",
+      "status": "invested",
       "ticker": "ITIETF",
       "position_id": 5,
       "cash_est": null
@@ -749,19 +749,7 @@
       "cash_est": 10000.0
     }
   ],
-  "entry_signals": [
-    {
-      "slot": 2,
-      "ticker": "TECH.NS",
-      "display_ticker": "TECH",
-      "price": 35.72999954223633,
-      "pct_dist": -3.938702866118091,
-      "rank": 1,
-      "qty": 279,
-      "amount": 9968.669872283936,
-      "date": "2026-12-18"
-    }
-  ],
+  "entry_signals": [],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -789,7 +777,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-18T10:06:29",
+  "last_scan": "2026-12-21T03:45:37",
   "telegram_configured": true,
-  "server_time": "2026-12-18T10:06:29"
+  "server_time": "2026-12-21T03:45:37"
 }
