@@ -58,12 +58,12 @@
       "entry_date": "2026-12-17",
       "qty": 296,
       "avg_price": 36.08,
-      "status": "OPEN",
+      "status": "CLOSED",
       "slot": 1,
-      "exit_date": null,
-      "exit_price": null,
-      "exit_reason": null,
-      "exit_pnl_pct": null,
+      "exit_date": "2026-12-21",
+      "exit_price": 36.43,
+      "exit_reason": "manual",
+      "exit_pnl_pct": 0.9700665188470107,
       "note": "buy signal",
       "created_at": "2026-12-17T10:00:30.242Z",
       "trade_start": "2026-12-17"
@@ -745,7 +745,7 @@
       "pnl_pct": 2.000000000000006,
       "detail": "target 36.80 (+2%) touched, day high 37.00; live price 35.94",
       "created_at": "2026-12-18T03:45:54",
-      "seen": false,
+      "seen": true,
       "telegram_ok": true
     },
     {
@@ -770,7 +770,7 @@
       "pnl_pct": 0.7500000000000049,
       "detail": "+1% was touched earlier; low 36.35 <= breakeven stop 36.35; live price 36.47",
       "created_at": "2026-12-21T04:01:00",
-      "seen": false,
+      "seen": true,
       "telegram_ok": true
     }
   ],
