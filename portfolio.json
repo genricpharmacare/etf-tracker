@@ -772,15 +772,40 @@
       "created_at": "2026-12-21T04:01:00",
       "seen": true,
       "telegram_ok": true
+    },
+    {
+      "id": 59,
+      "position_id": -2,
+      "ticker": "HDFCPSUBK.NS",
+      "key": "2026-12-21|2|HDFCPSUBK.NS",
+      "reason": "buy_signal",
+      "price": 92.75,
+      "pnl_pct": null,
+      "detail": "Slot 2: Rank #1 (-4.17% vs 10DMA). Suggested qty 107 (~₹9,924)",
+      "created_at": "2026-12-21T09:31:00",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-21T09:15:44",
+    "last_scan": "2026-12-21T09:31:00",
     "entry_signals": {
       "date": "2026-12-21",
-      "signals": []
+      "signals": [
+        {
+          "slot": 2,
+          "ticker": "HDFCPSUBK.NS",
+          "display_ticker": "HDFCPSUBK",
+          "price": 92.75,
+          "pct_dist": -4.174976063899153,
+          "rank": 1,
+          "qty": 107,
+          "amount": 9924.25,
+          "date": "2026-12-21"
+        }
+      ]
     }
   },
   "next_position_id": 6,
-  "next_alert_id": 59
+  "next_alert_id": 60
 }
