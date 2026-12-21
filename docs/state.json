@@ -753,7 +753,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-21T07:45:42",
+  "last_scan": "2026-12-21T08:00:37",
   "telegram_configured": true,
-  "server_time": "2026-12-21T07:45:42"
+  "server_time": "2026-12-21T08:00:37"
 }
