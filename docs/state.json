@@ -9,18 +9,18 @@
       "qty": 296.0,
       "avg_price": 36.08,
       "note": "buy signal",
-      "cmp": 36.68000030517578,
+      "cmp": 36.470001220703125,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-21",
-      "dma": 37.62299919128418,
-      "pct_dist": -2.506442618553535,
-      "ema_fast": 36.7961210874911,
-      "ema_slow": 36.24849069956593,
+      "dma": 37.601999282836914,
+      "pct_dist": -3.0104730698467916,
+      "ema_fast": 36.72612139266688,
+      "ema_slow": 36.238246841786776,
       "invested": 10679.68,
-      "value": 10857.280090332031,
-      "pnl": 177.60009033203096,
-      "pnl_pct": 1.6629720209971812,
+      "value": 10795.120361328125,
+      "pnl": 115.44036132812471,
+      "pnl_pct": 1.080934647181615,
       "days_held": 4,
       "days_left": 1,
       "tp_price": 36.8016,
@@ -30,9 +30,9 @@
       "trailing": false,
       "trail_stop": null,
       "trail_since": null,
-      "exit_reason": null,
-      "exit_label": null,
-      "exit_detail": null
+      "exit_reason": "breakeven_stop",
+      "exit_label": "Breakeven stop hit (entry +0.75%)",
+      "exit_detail": "+1% was touched earlier; low 36.35 <= breakeven stop 36.35; live price 36.47"
     }
   ],
   "closed_positions": [
@@ -71,6 +71,19 @@
     }
   ],
   "alerts": [
+    {
+      "id": 58,
+      "position_id": 5,
+      "display_ticker": "ITIETF",
+      "reason": "breakeven_stop",
+      "label": "Breakeven stop hit (entry +0.75%)",
+      "price": 36.3506,
+      "pnl_pct": 0.7500000000000049,
+      "detail": "+1% was touched earlier; low 36.35 <= breakeven stop 36.35; live price 36.47",
+      "created_at": "2026-12-21T04:01:00",
+      "seen": false,
+      "telegram_ok": true
+    },
     {
       "id": 57,
       "position_id": -2,
@@ -707,36 +720,23 @@
       "created_at": "2026-10-16T06:17:46",
       "seen": false,
       "telegram_ok": true
-    },
-    {
-      "id": 5,
-      "position_id": -1,
-      "display_ticker": "TEST",
-      "reason": "late_hold_ema_exit",
-      "label": "Late-hold EMA 4/8 death cross",
-      "price": 100,
-      "pnl_pct": 0.6,
-      "detail": "[TEST - ignore] held 7 days (>= 6); fast EMA2 crossed below EMA13 (99.40 vs 99.55)",
-      "created_at": "2026-10-06T08:09:02",
-      "seen": false,
-      "telegram_ok": true
     }
   ],
   "summary": {
     "invested": 10679.68,
     "priced_invested": 10679.68,
-    "value": 10857.280090332031,
-    "pnl": 177.60009033203096,
-    "pnl_pct": 1.6629720209971735,
+    "value": 10795.120361328125,
+    "pnl": 115.44036132812471,
+    "pnl_pct": 1.0809346471816075,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
-    "action_count": 0
+    "action_count": 1
   },
   "slots": [
     {
       "id": 1,
-      "status": "invested",
+      "status": "pending_sell",
       "ticker": "ITIETF",
       "position_id": 5,
       "cash_est": null
@@ -777,7 +777,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-21T03:45:37",
+  "last_scan": "2026-12-21T04:01:00",
   "telegram_configured": true,
-  "server_time": "2026-12-21T03:45:37"
+  "server_time": "2026-12-21T04:01:00"
 }

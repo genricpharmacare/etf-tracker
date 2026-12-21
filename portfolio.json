@@ -760,15 +760,27 @@
       "created_at": "2026-12-18T09:30:48",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 58,
+      "position_id": 5,
+      "ticker": "ITIETF.NS",
+      "reason": "breakeven_stop",
+      "price": 36.3506,
+      "pnl_pct": 0.7500000000000049,
+      "detail": "+1% was touched earlier; low 36.35 <= breakeven stop 36.35; live price 36.47",
+      "created_at": "2026-12-21T04:01:00",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-21T03:45:37",
+    "last_scan": "2026-12-21T04:01:00",
     "entry_signals": {
       "date": "2026-12-21",
       "signals": []
     }
   },
   "next_position_id": 6,
-  "next_alert_id": 58
+  "next_alert_id": 59
 }
