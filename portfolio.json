@@ -67,6 +67,21 @@
       "note": "buy signal",
       "created_at": "2026-12-17T10:00:30.242Z",
       "trade_start": "2026-12-17"
+    },
+    {
+      "id": 6,
+      "ticker": "HDFCSILVER.NS",
+      "entry_date": "2026-12-22",
+      "qty": 78,
+      "avg_price": 137.22,
+      "status": "OPEN",
+      "slot": 1,
+      "exit_date": null,
+      "exit_price": null,
+      "exit_reason": null,
+      "exit_pnl_pct": null,
+      "note": "buy signal",
+      "created_at": "2026-12-22T10:00:03.974Z"
     }
   ],
   "alerts": [
@@ -858,6 +873,6 @@
       ]
     }
   },
-  "next_position_id": 6,
+  "next_position_id": 7,
   "next_alert_id": 64
 }
