@@ -1,5 +1,40 @@
 {
-  "open_positions": [],
+  "open_positions": [
+    {
+      "id": 6,
+      "ticker": "HDFCSILVER.NS",
+      "slot": 1,
+      "display_ticker": "HDFCSILVER",
+      "entry_date": "2026-12-22",
+      "qty": 78.0,
+      "avg_price": 137.22,
+      "note": "buy signal",
+      "cmp": 137.25,
+      "price_source": "live",
+      "price_error": null,
+      "price_date": "2026-12-22",
+      "dma": 144.4260009765625,
+      "pct_dist": -4.968635098971569,
+      "ema_fast": 140.68723975933597,
+      "ema_slow": 159.56004220728119,
+      "invested": 10703.16,
+      "value": 10705.5,
+      "pnl": 2.3400000000001455,
+      "pnl_pct": 0.021862702229996457,
+      "days_held": 0,
+      "days_left": 5,
+      "tp_price": 139.9644,
+      "sl_price": 131.7312,
+      "be_price": 138.24915000000001,
+      "be_armed": false,
+      "trailing": false,
+      "trail_stop": null,
+      "trail_since": null,
+      "exit_reason": null,
+      "exit_label": null,
+      "exit_detail": null
+    }
+  ],
   "closed_positions": [
     {
       "id": 5,
@@ -699,23 +734,23 @@
     }
   ],
   "summary": {
-    "invested": 0.0,
-    "priced_invested": 0,
-    "value": 0.0,
-    "pnl": 0.0,
-    "pnl_pct": null,
-    "open_count": 0,
-    "priced_count": 0,
+    "invested": 10703.16,
+    "priced_invested": 10703.16,
+    "value": 10705.5,
+    "pnl": 2.3400000000001455,
+    "pnl_pct": 0.021862702229996984,
+    "open_count": 1,
+    "priced_count": 1,
     "unpriced_count": 0,
     "action_count": 0
   },
   "slots": [
     {
       "id": 1,
-      "status": "free",
-      "ticker": null,
-      "position_id": null,
-      "cash_est": 10781.2311768
+      "status": "invested",
+      "ticker": "HDFCSILVER",
+      "position_id": 6,
+      "cash_est": null
     },
     {
       "id": 2,
@@ -725,19 +760,7 @@
       "cash_est": 10000.0
     }
   ],
-  "entry_signals": [
-    {
-      "slot": 1,
-      "ticker": "SILVER001.NS",
-      "display_ticker": "SILVER001",
-      "price": 14.5600004196167,
-      "pct_dist": -5.109486056866894,
-      "rank": 1,
-      "qty": 740,
-      "amount": 10774.400310516357,
-      "date": "2026-12-22"
-    }
-  ],
+  "entry_signals": [],
   "rules": {
     "dma_window": 10,
     "n_slots": 2,
@@ -765,7 +788,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-22T09:55:11",
+  "last_scan": "2026-12-22T10:00:34",
   "telegram_configured": true,
-  "server_time": "2026-12-22T09:55:11"
+  "server_time": "2026-12-22T10:00:34"
 }
