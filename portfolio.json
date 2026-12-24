@@ -866,27 +866,40 @@
       "created_at": "2026-12-24T09:30:48",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 65,
+      "position_id": -2,
+      "ticker": "MASPTOP50.NS",
+      "key": "2026-12-24|2|MASPTOP50.NS",
+      "reason": "buy_signal",
+      "price": 83.98999786376953,
+      "pnl_pct": null,
+      "detail": "Slot 2: Rank #1 (-6.04% vs 10DMA). Suggested qty 119 (~₹9,995)",
+      "created_at": "2026-12-24T09:44:28",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-24T09:30:48",
+    "last_scan": "2026-12-24T09:44:28",
     "entry_signals": {
       "date": "2026-12-24",
       "signals": [
         {
           "slot": 2,
-          "ticker": "ITBEES.NS",
-          "display_ticker": "ITBEES",
-          "price": 35.119998931884766,
-          "pct_dist": -6.169016415132833,
+          "ticker": "MASPTOP50.NS",
+          "display_ticker": "MASPTOP50",
+          "price": 83.98999786376953,
+          "pct_dist": -6.040945925438991,
           "rank": 1,
-          "qty": 284,
-          "amount": 9974.079696655273,
+          "qty": 119,
+          "amount": 9994.809745788574,
           "date": "2026-12-24"
         }
       ]
     }
   },
   "next_position_id": 7,
-  "next_alert_id": 65
+  "next_alert_id": 66
 }
