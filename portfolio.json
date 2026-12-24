@@ -879,27 +879,40 @@
       "created_at": "2026-12-24T09:44:28",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 66,
+      "position_id": -2,
+      "ticker": "MAHKTECH.NS",
+      "key": "2026-12-24|2|MAHKTECH.NS",
+      "reason": "buy_signal",
+      "price": 18.610000610351562,
+      "pnl_pct": null,
+      "detail": "Slot 2: Rank #1 (-5.96% vs 10DMA). Suggested qty 537 (~₹9,994)",
+      "created_at": "2026-12-24T09:45:55",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-24T09:44:28",
+    "last_scan": "2026-12-24T09:45:55",
     "entry_signals": {
       "date": "2026-12-24",
       "signals": [
         {
           "slot": 2,
-          "ticker": "MASPTOP50.NS",
-          "display_ticker": "MASPTOP50",
-          "price": 83.98999786376953,
-          "pct_dist": -6.040945925438991,
+          "ticker": "MAHKTECH.NS",
+          "display_ticker": "MAHKTECH",
+          "price": 18.610000610351562,
+          "pct_dist": -5.957852906265239,
           "rank": 1,
-          "qty": 119,
-          "amount": 9994.809745788574,
+          "qty": 537,
+          "amount": 9993.570327758789,
           "date": "2026-12-24"
         }
       ]
     }
   },
   "next_position_id": 7,
-  "next_alert_id": 66
+  "next_alert_id": 67
 }
