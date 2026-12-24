@@ -1,41 +1,17 @@
 {
-  "open_positions": [
+  "open_positions": [],
+  "closed_positions": [
     {
       "id": 6,
-      "ticker": "HDFCSILVER.NS",
-      "slot": 1,
       "display_ticker": "HDFCSILVER",
+      "slot": 1,
       "entry_date": "2026-12-22",
-      "qty": 78.0,
-      "avg_price": 137.22,
-      "note": "buy signal",
-      "cmp": 139.94000244140625,
-      "price_source": "live",
-      "price_error": null,
-      "price_date": "2026-12-24",
-      "dma": 143.3210006713867,
-      "pct_dist": -2.359038950427494,
-      "ema_fast": 140.46927162883685,
-      "ema_slow": 158.58465091419978,
-      "invested": 10703.16,
-      "value": 10915.320190429688,
-      "pnl": 212.16019042968765,
-      "pnl_pct": 1.9822201147108667,
-      "days_held": 2,
-      "days_left": 3,
-      "tp_price": 139.9644,
-      "sl_price": 131.7312,
-      "be_price": 138.24915000000001,
-      "be_armed": false,
-      "trailing": false,
-      "trail_stop": null,
-      "trail_since": null,
-      "exit_reason": null,
-      "exit_label": null,
-      "exit_detail": null
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-24",
+      "exit_price": 139.95,
+      "exit_reason": "manual",
+      "exit_label": "manual",
+      "pnl_pct": 1.9895059029295947
+    },
     {
       "id": 5,
       "display_ticker": "ITIETF",
@@ -734,23 +710,23 @@
     }
   ],
   "summary": {
-    "invested": 10703.16,
-    "priced_invested": 10703.16,
-    "value": 10915.320190429688,
-    "pnl": 212.16019042968765,
-    "pnl_pct": 1.982220114710867,
-    "open_count": 1,
-    "priced_count": 1,
+    "invested": 0.0,
+    "priced_invested": 0,
+    "value": 0.0,
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "open_count": 0,
+    "priced_count": 0,
     "unpriced_count": 0,
     "action_count": 0
   },
   "slots": [
     {
       "id": 1,
-      "status": "invested",
-      "ticker": "HDFCSILVER",
-      "position_id": 6,
-      "cash_est": null
+      "status": "blocked_t1",
+      "ticker": null,
+      "position_id": null,
+      "cash_est": 10914.025940999998
     },
     {
       "id": 2,
@@ -788,7 +764,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-24T03:45:34",
+  "last_scan": "2026-12-24T03:49:33",
   "telegram_configured": true,
-  "server_time": "2026-12-24T03:45:34"
+  "server_time": "2026-12-24T03:49:33"
 }
