@@ -947,15 +947,40 @@
       "created_at": "2026-12-29T03:45:36",
       "seen": false,
       "telegram_ok": true
+    },
+    {
+      "id": 70,
+      "position_id": -2,
+      "ticker": "MAFANG.NS",
+      "key": "2026-12-29|2|MAFANG.NS",
+      "reason": "buy_signal",
+      "price": 225.39999389648438,
+      "pnl_pct": null,
+      "detail": "Slot 2: Rank #1 (-4.96% vs 10DMA). Suggested qty 44 (~₹9,918)",
+      "created_at": "2026-12-29T09:30:46",
+      "seen": false,
+      "telegram_ok": true
     }
   ],
   "meta": {
-    "last_scan": "2026-12-29T09:29:18",
+    "last_scan": "2026-12-29T09:30:46",
     "entry_signals": {
       "date": "2026-12-29",
-      "signals": []
+      "signals": [
+        {
+          "slot": 2,
+          "ticker": "MAFANG.NS",
+          "display_ticker": "MAFANG",
+          "price": 225.39999389648438,
+          "pct_dist": -4.959882071563271,
+          "rank": 1,
+          "qty": 44,
+          "amount": 9917.599731445312,
+          "date": "2026-12-29"
+        }
+      ]
     }
   },
   "next_position_id": 8,
-  "next_alert_id": 70
+  "next_alert_id": 71
 }
