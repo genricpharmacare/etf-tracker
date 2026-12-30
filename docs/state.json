@@ -9,18 +9,18 @@
       "qty": 588.0,
       "avg_price": 18.54,
       "note": "buy signal",
-      "cmp": 18.549999237060547,
+      "cmp": 18.510000228881836,
       "price_source": "live",
       "price_error": null,
       "price_date": "2026-12-30",
-      "dma": 19.345000076293946,
-      "pct_dist": -4.109593363132738,
-      "ema_fast": 18.814682595740077,
-      "ema_slow": 20.34157531823403,
+      "dma": 19.341000175476076,
+      "pct_dist": -4.296571733906128,
+      "ema_fast": 18.80134959301384,
+      "ema_slow": 20.33962414710336,
       "invested": 10901.519999999999,
-      "value": 10907.399551391602,
-      "pnl": 5.879551391602945,
-      "pnl_pct": 0.053933317478682456,
+      "value": 10883.88013458252,
+      "pnl": -17.639865417479086,
+      "pnl_pct": -0.1618110632047638,
       "days_held": 2,
       "days_left": 3,
       "tp_price": 18.9108,
@@ -32,7 +32,7 @@
       "trail_since": "2026-12-28",
       "exit_reason": "trail_stop",
       "exit_label": "Trailing stop hit (0.25% below peak)",
-      "exit_detail": "low 18.46 <= trailing stop 18.99 (peak 19.04, -0.25%); live price 18.55"
+      "exit_detail": "low 18.46 <= trailing stop 18.99 (peak 19.04, -0.25%); live price 18.51"
     }
   ],
   "closed_positions": [
@@ -747,9 +747,9 @@
   "summary": {
     "invested": 10901.519999999999,
     "priced_invested": 10901.519999999999,
-    "value": 10907.399551391602,
-    "pnl": 5.879551391602945,
-    "pnl_pct": 0.05393331747869055,
+    "value": 10883.88013458252,
+    "pnl": -17.639865417479086,
+    "pnl_pct": -0.16181106320475575,
     "open_count": 1,
     "priced_count": 1,
     "unpriced_count": 0,
@@ -799,7 +799,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-30T04:45:44",
+  "last_scan": "2026-12-30T05:00:44",
   "telegram_configured": true,
-  "server_time": "2026-12-30T04:45:44"
+  "server_time": "2026-12-30T05:00:44"
 }
