@@ -90,12 +90,12 @@
       "entry_date": "2026-12-28",
       "qty": 588,
       "avg_price": 18.54,
-      "status": "OPEN",
+      "status": "CLOSED",
       "slot": 1,
-      "exit_date": null,
-      "exit_price": null,
-      "exit_reason": null,
-      "exit_pnl_pct": null,
+      "exit_date": "2026-12-31",
+      "exit_price": 18.48,
+      "exit_reason": "manual",
+      "exit_pnl_pct": -0.32362459546924877,
       "note": "buy signal",
       "created_at": "2026-12-28T09:56:13.142Z",
       "trade_start": "2026-12-28",
@@ -933,7 +933,7 @@
       "pnl_pct": 1.9999999999999956,
       "detail": "target 18.91 touched (high 19.04) and still Rank #1 - do NOT sell. Trailing stop starts next session at peak -0.25% (never below 18.91).",
       "created_at": "2026-12-28T09:57:07",
-      "seen": false,
+      "seen": true,
       "telegram_ok": true
     },
     {
@@ -945,7 +945,7 @@
       "pnl_pct": 1.9999999999999956,
       "detail": "low 18.09 <= trailing stop 18.91 (peak 18.91, -0.25%); live price 18.66",
       "created_at": "2026-12-29T03:45:36",
-      "seen": false,
+      "seen": true,
       "telegram_ok": true
     },
     {
