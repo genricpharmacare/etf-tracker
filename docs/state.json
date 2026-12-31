@@ -1,41 +1,17 @@
 {
-  "open_positions": [
+  "open_positions": [],
+  "closed_positions": [
     {
       "id": 7,
-      "ticker": "MAHKTECH.NS",
-      "slot": 1,
       "display_ticker": "MAHKTECH",
+      "slot": 1,
       "entry_date": "2026-12-28",
-      "qty": 588.0,
-      "avg_price": 18.54,
-      "note": "buy signal",
-      "cmp": 18.389999389648438,
-      "price_source": "live",
-      "price_error": null,
-      "price_date": "2026-12-31",
-      "dma": 18.992000007629393,
-      "pct_dist": -3.169758939232952,
-      "ema_fast": 18.573562459950235,
-      "ema_slow": 20.15447480585249,
-      "invested": 10901.519999999999,
-      "value": 10813.319641113281,
-      "pnl": -88.20035888671737,
-      "pnl_pct": -0.8090647807527598,
-      "days_held": 3,
-      "days_left": 2,
-      "tp_price": 18.9108,
-      "sl_price": 17.798399999999997,
-      "be_price": 18.67905,
-      "be_armed": true,
-      "trailing": true,
-      "trail_stop": 18.992400913238527,
-      "trail_since": "2026-12-28",
-      "exit_reason": "trail_stop",
-      "exit_label": "Trailing stop hit (0.25% below peak)",
-      "exit_detail": "low 18.15 <= trailing stop 18.99 (peak 19.04, -0.25%); live price 18.39"
-    }
-  ],
-  "closed_positions": [
+      "exit_date": "2026-12-31",
+      "exit_price": 18.48,
+      "exit_reason": "manual",
+      "exit_label": "manual",
+      "pnl_pct": -0.32362459546924877
+    },
     {
       "id": 6,
       "display_ticker": "HDFCSILVER",
@@ -142,7 +118,7 @@
       "pnl_pct": 1.9999999999999956,
       "detail": "low 18.09 <= trailing stop 18.91 (peak 18.91, -0.25%); live price 18.66",
       "created_at": "2026-12-29T03:45:36",
-      "seen": false,
+      "seen": true,
       "telegram_ok": true
     },
     {
@@ -155,7 +131,7 @@
       "pnl_pct": 1.9999999999999956,
       "detail": "target 18.91 touched (high 19.04) and still Rank #1 - do NOT sell. Trailing stop starts next session at peak -0.25% (never below 18.91).",
       "created_at": "2026-12-28T09:57:07",
-      "seen": false,
+      "seen": true,
       "telegram_ok": true
     },
     {
@@ -745,23 +721,23 @@
     }
   ],
   "summary": {
-    "invested": 10901.519999999999,
-    "priced_invested": 10901.519999999999,
-    "value": 10813.319641113281,
-    "pnl": -88.20035888671737,
-    "pnl_pct": -0.8090647807527517,
-    "open_count": 1,
-    "priced_count": 1,
+    "invested": 0.0,
+    "priced_invested": 0,
+    "value": 0.0,
+    "pnl": 0.0,
+    "pnl_pct": null,
+    "open_count": 0,
+    "priced_count": 0,
     "unpriced_count": 0,
-    "action_count": 1
+    "action_count": 0
   },
   "slots": [
     {
       "id": 1,
-      "status": "pending_sell",
-      "ticker": "MAHKTECH",
-      "position_id": 7,
-      "cash_est": null
+      "status": "blocked_t1",
+      "ticker": null,
+      "position_id": null,
+      "cash_est": 10864.175414399999
     },
     {
       "id": 2,
@@ -811,7 +787,7 @@
     "late_hold_ema_slow": 8,
     "close_rules_from": "14:30"
   },
-  "last_scan": "2026-12-31T10:00:33",
+  "last_scan": "2026-12-31T10:45:55",
   "telegram_configured": true,
-  "server_time": "2026-12-31T10:00:33"
+  "server_time": "2026-12-31T10:45:55"
 }
