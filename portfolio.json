@@ -115,7 +115,8 @@
       "exit_reason": null,
       "exit_pnl_pct": null,
       "note": "buy signal",
-      "created_at": "2027-01-01T09:52:58.183Z"
+      "created_at": "2027-01-01T09:52:58.183Z",
+      "trade_start": "2027-01-01"
     }
   ],
   "alerts": [
@@ -1017,22 +1018,10 @@
     }
   ],
   "meta": {
-    "last_scan": "2027-01-01T09:47:19",
+    "last_scan": "2027-01-01T09:53:21",
     "entry_signals": {
       "date": "2027-01-01",
-      "signals": [
-        {
-          "slot": 1,
-          "ticker": "ALPHA.NS",
-          "display_ticker": "ALPHA",
-          "price": 48.029998779296875,
-          "pct_dist": -5.047152269241869,
-          "rank": 1,
-          "qty": 226,
-          "amount": 10854.779724121094,
-          "date": "2027-01-01"
-        }
-      ]
+      "signals": []
     }
   },
   "next_position_id": 9,
